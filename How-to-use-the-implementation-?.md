@@ -23,4 +23,3 @@ The implementation tries hard to be backwards compatible, i.e., MPTCP should wor
 1. Copied to become the master subflow
 1. Then upgraded through a C++ hack ("in-place new") to an MpTcpSocketBase
 
-- the TcpSocketBase sends 
