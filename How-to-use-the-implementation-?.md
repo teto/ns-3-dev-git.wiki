@@ -21,6 +21,6 @@ The ns3 id  management is different then from the standard, i.e. it assigns a pe
 The implementation tries hard to be backwards compatible, i.e., MPTCP should work with all current scripts without requiring specific scripts. An MPTCP socket is in fact at the beginning a legacy TcpSocketBase which upon reception of an MP_CAPABLE will be:
 
 1. Copied to become the master subflow
-#. Then upgraded through a C++ hack ("in-place new") to an MpTcpSocketBase
+1. Then upgraded through a C++ hack ("in-place new") to an MpTcpSocketBase
 
 - the TcpSocketBase sends 
