@@ -19,6 +19,8 @@ There is no path management module as in the linux kernel, the application is in
 The ns3 id  management is different then from the standard, i.e. it assigns a per subflow id rather then per address, because it makes experimentation easier and IMO should be the standard.
 
 The implementation tries hard to be backwards compatible, i.e., MPTCP should work with all current scripts without requiring specific scripts. An MPTCP socket is in fact at the beginning a legacy TcpSocketBase which upon reception of an MP_CAPABLE will be:
-#. Copied to become the master subflow
-#. Then upgraded through a C++ hack ("in-place new") to an MpTcpSocketBase
+
+    #. Copied to become the master subflow
+    #. Then upgraded through a C++ hack ("in-place new") to an MpTcpSocketBase
+
 - the TcpSocketBase sends 
