@@ -7,6 +7,7 @@ Development is on a halt so feel free to fork it and report improvements directl
 
 You can try different forks:
 
+- This is the latest fork https://github.com/Kashif-Nadeem/ns-3-dev-git
 - A fork has been made here, it solved some bugs but removed the backwards compatibility code that made TCP usable with all scripts:
 https://github.com/kusoof/ns-3-dev-git
 - https://github.com/JamesRaynor67/mptcp_with_machine_learning is a fork of the previous one
